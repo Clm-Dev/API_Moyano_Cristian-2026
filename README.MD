@@ -52,9 +52,7 @@ APP_ID=tu_firebase_app_id
 
 3. **Iniciar el servidor en modo desarrollo:**
    ```bash
-   npm start 
-   ```
-   npm run dev
+   npm start / npm run dev
    ```
    *El servidor correrá en: `http://localhost:3000`*
 
